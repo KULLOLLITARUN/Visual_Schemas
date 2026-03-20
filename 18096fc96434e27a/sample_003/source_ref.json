@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "qnaVisual",
+  "slug": "18096fc96434e27a",
+  "sample_number": 3,
+  "source_top_folder": "repo_11510",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11510\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11510\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 46,
+  "project_name": "AdventureWorks Report_AI Complete",
+  "page_name": "Q&A",
+  "page_id": "ReportSection0b810c404515611548b3",
+  "visual_id": "605f5d8d94277707bb8d",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

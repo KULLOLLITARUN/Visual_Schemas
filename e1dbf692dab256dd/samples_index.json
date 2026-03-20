@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_001",
+    "source_top_folder": "repo_11143",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11143\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 16,
+    "visual_id": "ea261a0b7a2d9d77ee3b",
+    "visual_title": "Passengers Travelled by Class"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_002",
+    "source_top_folder": "repo_11168",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11168\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "0be1189cec01088b6eb3",
+    "visual_title": "Evolution des commandes annulées"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_003",
+    "source_top_folder": "repo_11168",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11168\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 48,
+    "visual_id": "07445684566846d357d4",
+    "visual_title": "Evolution des commandes annulées"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_004",
+    "source_top_folder": "repo_11269",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11269\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 4,
+    "visual_id": "8e2cd42a200c007aeb32",
+    "visual_title": "TOTAL ALIVE & SUM OF DIABETES"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_005",
+    "source_top_folder": "repo_11286",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11286\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 21,
+    "visual_id": "df23d75ab1aea2b7374a",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_006",
+    "source_top_folder": "repo_11338",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11338\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "38d3f70a930e97d14060",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_007",
+    "source_top_folder": "repo_11404",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11404\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "6e362c4a7b506301cad6",
+    "visual_title": "Total Revenue by Products and Store"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_008",
+    "source_top_folder": "repo_11550",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11550\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 6,
+    "visual_id": "6c0b7de03bc4c9a1df7e",
+    "visual_title": "Sales by Month"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_009",
+    "source_top_folder": "repo_11571",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11571\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "8d4a359d423fbc66241d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\e1dbf692dab256dd\\sample_010",
+    "source_top_folder": "repo_11577",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11577\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "c83569dcc8ec9ac6ff48",
+    "visual_title": "ClaimStatus"
+  }
+]

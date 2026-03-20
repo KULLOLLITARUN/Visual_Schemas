@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "filledMap",
+  "slug": "34101ba957a4b034",
+  "sample_number": 10,
+  "source_top_folder": "repo_11325",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11325\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11325\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11325\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 12,
+  "project_name": "Amazon_prime",
+  "page_name": "Dashboard",
+  "page_id": "5d841db7ff08265b9c3c",
+  "visual_id": "ff9ae3aa03cef6bc4d2c",
+  "visual_title": "Total Sales by Country",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

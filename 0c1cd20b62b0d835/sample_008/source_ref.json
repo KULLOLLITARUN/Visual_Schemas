@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "slicer",
+  "slug": "0c1cd20b62b0d835",
+  "sample_number": 8,
+  "source_top_folder": "PlotlyJS Visual by Akvelon",
+  "source_folder_name": "training",
+  "rel_source_folder": "PlotlyJS Visual by Akvelon\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\PlotlyJS Visual by Akvelon\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "PlotlyJS Visual by Akvelon\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 50,
+  "project_name": "PlotlyJS Visual by Akvelon",
+  "page_name": "Box Plots (Field parameters)",
+  "page_id": "ReportSectionb2548917eb503d80e901",
+  "visual_id": "21618d01952e98430180",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

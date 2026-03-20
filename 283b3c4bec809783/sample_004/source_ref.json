@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "kpi",
+  "slug": "283b3c4bec809783",
+  "sample_number": 4,
+  "source_top_folder": "repo_11344",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11344\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11344\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11344\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 3,
+  "project_name": "power bi tutorial",
+  "page_name": "Page 1",
+  "page_id": "5decf6682cba0a170d00",
+  "visual_id": "02207616e18da0b292e9",
+  "visual_title": "sales 2004 based on months",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

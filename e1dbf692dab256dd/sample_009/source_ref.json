@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "ribbonChart",
+  "slug": "e1dbf692dab256dd",
+  "sample_number": 9,
+  "source_top_folder": "repo_11571",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11571\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11571\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11571\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 1,
+  "project_name": "global_store",
+  "page_name": "Page 1",
+  "page_id": "01e2d08a29f8c5ceb29d",
+  "visual_id": "8d4a359d423fbc66241d",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

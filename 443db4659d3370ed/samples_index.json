@@ -1,0 +1,32 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\443db4659d3370ed\\sample_001",
+    "source_top_folder": "repo_11391",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11391\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 13,
+    "visual_id": "d06696e96905194b384f",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\443db4659d3370ed\\sample_002",
+    "source_top_folder": "repo_11391",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11391\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 17,
+    "visual_id": "2440ca3eb777b1a20fab",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\443db4659d3370ed\\sample_003",
+    "source_top_folder": "repo_11391",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11391\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 25,
+    "visual_id": "ddc96edf8703f1359cf5",
+    "visual_title": ""
+  }
+]

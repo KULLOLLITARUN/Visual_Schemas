@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "filledMap",
+  "slug": "34101ba957a4b034",
+  "sample_number": 6,
+  "source_top_folder": "repo_11203",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11203\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11203\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11203\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 23,
+  "project_name": "Addidas_webstore_Dashboard",
+  "page_name": "Map-chart",
+  "page_id": "ReportSectionbd4f52e7aa5ed5dfd6de",
+  "visual_id": "c67a6b7792ff924ca6fa",
+  "visual_title": "Geographical Distribution of Products",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "pythonVisual",
+  "slug": "443db4659d3370ed",
+  "sample_number": 2,
+  "source_top_folder": "repo_11391",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11391\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11391\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11391\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 17,
+  "project_name": "Accident Analysis Final",
+  "page_name": "Page 3",
+  "page_id": "ReportSectiona0b81d5bb26850528b72",
+  "visual_id": "2440ca3eb777b1a20fab",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

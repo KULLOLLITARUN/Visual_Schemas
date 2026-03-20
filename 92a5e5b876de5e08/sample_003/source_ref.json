@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "treemap",
+  "slug": "92a5e5b876de5e08",
+  "sample_number": 3,
+  "source_top_folder": "repo_11078",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11078\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11078\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11078\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 8,
+  "project_name": "Project",
+  "page_name": "Page 1",
+  "page_id": "0114febe796edbc1adfc",
+  "visual_id": "e34e54aa0868cf9e77b0",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

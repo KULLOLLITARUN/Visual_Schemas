@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_001",
+    "source_top_folder": "repo_11098",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11098\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "e432ad321ec4a4afd82c",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_002",
+    "source_top_folder": "repo_11113",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11113\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "8f16741d498b6c0eee59",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_003",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 32,
+    "visual_id": "77e2739eb7459fe4913f",
+    "visual_title": "Top Sales by Platform"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_004",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 86,
+    "visual_id": "ff3ba262cb376421a120",
+    "visual_title": "Games Released by Year"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_005",
+    "source_top_folder": "repo_11162",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11162\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 13,
+    "visual_id": "6f1c953b11e3557147d0",
+    "visual_title": "Hourly Revenue & AOV"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_006",
+    "source_top_folder": "repo_11251",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11251\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 3,
+    "visual_id": "08df126e524386ee2cb4",
+    "visual_title": "Total sales % Margin by Category in Time"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_007",
+    "source_top_folder": "repo_11251",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11251\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 49,
+    "visual_id": "998c7a3583cc2b802c08",
+    "visual_title": "Total sales with Margin  by Region in Time"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_008",
+    "source_top_folder": "repo_11269",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11269\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "6c3966e6ec439ddcd5fb",
+    "visual_title": "AVG OF SERUM"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_009",
+    "source_top_folder": "repo_11269",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11269\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "d553d094ac639a859644",
+    "visual_title": "TOTAL ALIVE CANCER"
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\ca32e8946c98351e\\sample_010",
+    "source_top_folder": "repo_11298",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11298\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "70e8fd81c875034b55e4",
+    "visual_title": "Revenue by Country"
+  }
+]

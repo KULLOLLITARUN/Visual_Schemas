@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "map",
+  "slug": "16c71f3efff79291",
+  "sample_number": 10,
+  "source_top_folder": "repo_11234",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11234\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11234\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11234\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 19,
+  "project_name": "client_report_2",
+  "page_name": "Dashboard 1",
+  "page_id": "d7eff09091d90e5b8054",
+  "visual_id": "3e86112c009806271c0d",
+  "visual_title": "Gender Distribution by State (filter Year accordingly)",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "multiRowCard",
+  "slug": "a0ad27128565025c",
+  "sample_number": 9,
+  "source_top_folder": "repo_11577",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11577\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11577\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11577\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 1,
+  "project_name": "Insurance_Claims.pbix",
+  "page_name": "Page 1",
+  "page_id": "236de26959c9ef4f4560",
+  "visual_id": "05cac8e9ede71712269b",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,11 @@
+{
+  "category": "core",
+  "visual_type": "scriptVisual",
+  "slug": "34768feae470e129",
+  "total_found": 7,
+  "samples_saved": 7,
+  "unique_training_files": 1,
+  "training_files": [
+    "repo_12790\\training\\visuals_training.jsonl"
+  ]
+}

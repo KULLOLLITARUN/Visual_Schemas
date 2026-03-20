@@ -1,0 +1,15 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedAreaChart",
+  "slug": "2d276fcb5d632e9e",
+  "total_found": 5,
+  "samples_saved": 5,
+  "unique_training_files": 5,
+  "training_files": [
+    "repo_11338\\training\\visuals_training.jsonl",
+    "repo_12661\\training\\visuals_training.jsonl",
+    "repo_12729\\training\\visuals_training.jsonl",
+    "repo_12949\\training\\visuals_training.jsonl",
+    "repo_13025\\training\\visuals_training.jsonl"
+  ]
+}

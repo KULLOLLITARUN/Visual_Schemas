@@ -1,0 +1,16 @@
+{
+  "category": "core",
+  "visual_type": "bookmarkNavigator",
+  "slug": "a03a876bd9b5c8cd",
+  "total_found": 10,
+  "samples_saved": 10,
+  "unique_training_files": 6,
+  "training_files": [
+    "repo_11726\\training\\visuals_training.jsonl",
+    "repo_11747\\training\\visuals_training.jsonl",
+    "repo_12282\\training\\visuals_training.jsonl",
+    "repo_12299\\training\\visuals_training.jsonl",
+    "repo_12408\\training\\visuals_training.jsonl",
+    "repo_13074\\training\\visuals_training.jsonl"
+  ]
+}

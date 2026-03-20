@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "ribbonChart",
+  "slug": "e1dbf692dab256dd",
+  "sample_number": 1,
+  "source_top_folder": "repo_11143",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11143\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11143\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11143\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 16,
+  "project_name": "Airline Passenger satification Dashboard",
+  "page_name": "Insight's",
+  "page_id": "ReportSection",
+  "visual_id": "ea261a0b7a2d9d77ee3b",
+  "visual_title": "Passengers Travelled by Class",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "multiRowCard",
+  "slug": "a0ad27128565025c",
+  "sample_number": 7,
+  "source_top_folder": "repo_11491",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11491\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11491\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11491\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 43,
+  "project_name": "Powerbiiii",
+  "page_name": "Customer Segmentation (Churned, Repeat, High-Value)",
+  "page_id": "f43a66b9343f000cc4b2",
+  "visual_id": "6572a25aa87027866069",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "map",
+  "slug": "16c71f3efff79291",
+  "sample_number": 7,
+  "source_top_folder": "repo_11159",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11159\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11159\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 11,
+  "project_name": "Vgsales",
+  "page_name": "Map",
+  "page_id": "12c174af0e305f6c8e6d",
+  "visual_id": "cb942e6bd0c8e9fcbd34",
+  "visual_title": "Region Map",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

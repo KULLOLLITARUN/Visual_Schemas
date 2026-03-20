@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedBarChart",
+  "slug": "81a08084375e5dc2",
+  "sample_number": 3,
+  "source_top_folder": "repo_11234",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11234\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11234\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11234\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 4,
+  "project_name": "client_report_2",
+  "page_name": "Dashboard 2",
+  "page_id": "0b6fd2713ba1c00044b0",
+  "visual_id": "91d52c577e46137915e9",
+  "visual_title": "Gender Distribution based on COB (filter Year accordingly)",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

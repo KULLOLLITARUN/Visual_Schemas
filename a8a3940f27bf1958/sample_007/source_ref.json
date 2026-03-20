@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "shape",
+  "slug": "a8a3940f27bf1958",
+  "sample_number": 7,
+  "source_top_folder": "Polar Chart (Pro)",
+  "source_folder_name": "training",
+  "rel_source_folder": "Polar Chart (Pro)\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Polar Chart (Pro)\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Polar Chart (Pro)\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 16,
+  "project_name": "Polar Chart (Pro)",
+  "page_name": "Features & Customizations II",
+  "page_id": "cce97266d8080840a187",
+  "visual_id": "7e7afaaf806522914ee6",
+  "visual_title": "Custom Fill type ",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

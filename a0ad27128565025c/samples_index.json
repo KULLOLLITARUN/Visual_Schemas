@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\a0ad27128565025c\\sample_001",
+    "source_top_folder": "Radar Chart by MAQ Software",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Radar Chart by MAQ Software\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 22,
+    "visual_id": "e815c03126da890100b7",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\a0ad27128565025c\\sample_002",
+    "source_top_folder": "repo_11338",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11338\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 22,
+    "visual_id": "b6596ff0a2ec0691b83c",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\a0ad27128565025c\\sample_003",
+    "source_top_folder": "repo_11439",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11439\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 13,
+    "visual_id": "dde0f97872304d20f53d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\a0ad27128565025c\\sample_004",
+    "source_top_folder": "repo_11467",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11467\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 16,
+    "visual_id": "9c1a5a5688fb6a99b993",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\a0ad27128565025c\\sample_005",
+    "source_top_folder": "repo_11467",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11467\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 52,
+    "visual_id": "4168233ad8b646009f6b",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\a0ad27128565025c\\sample_006",
+    "source_top_folder": "repo_11491",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11491\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 32,
+    "visual_id": "55bb49dc7f2718c7e1e3",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\a0ad27128565025c\\sample_007",
+    "source_top_folder": "repo_11491",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11491\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 43,
+    "visual_id": "6572a25aa87027866069",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\a0ad27128565025c\\sample_008",
+    "source_top_folder": "repo_11510",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 56,
+    "visual_id": "f4308d3a9a49d810ada4",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\a0ad27128565025c\\sample_009",
+    "source_top_folder": "repo_11577",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11577\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "05cac8e9ede71712269b",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\a0ad27128565025c\\sample_010",
+    "source_top_folder": "repo_11579",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11579\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "fee4165e8797147021b4",
+    "visual_title": ""
+  }
+]

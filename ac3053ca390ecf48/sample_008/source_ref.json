@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "stackedAreaChart",
+  "slug": "ac3053ca390ecf48",
+  "sample_number": 8,
+  "source_top_folder": "repo_11565",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11565\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11565\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11565\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 77,
+  "project_name": "SRIDHAR powerbi  project",
+  "page_name": "Task 13",
+  "page_id": "f59c54784ae7fe9205e2",
+  "visual_id": "8a58eb6f52b75d01918d",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

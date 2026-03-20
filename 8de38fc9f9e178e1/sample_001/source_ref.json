@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "clusteredBarChart",
+  "slug": "8de38fc9f9e178e1",
+  "sample_number": 1,
+  "source_top_folder": "Radar Chart by Clear Peaks",
+  "source_folder_name": "training",
+  "rel_source_folder": "Radar Chart by Clear Peaks\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Radar Chart by Clear Peaks\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Radar Chart by Clear Peaks\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 4,
+  "project_name": "Radar Chart by Clear Peaks",
+  "page_name": "Summary",
+  "page_id": "ReportSection13747b4ab723bd655217",
+  "visual_id": "d100b431b89d33a0a5bc",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

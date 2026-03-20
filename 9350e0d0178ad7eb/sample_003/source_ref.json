@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "areaChart",
+  "slug": "9350e0d0178ad7eb",
+  "sample_number": 3,
+  "source_top_folder": "repo_11089",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11089\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11089\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11089\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 10,
+  "project_name": "Healthcare_DB",
+  "page_name": "Page 1",
+  "page_id": "7db1bf707bdb60b07951",
+  "visual_id": "97d9cba5faeaa0e84829",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "multiRowCard",
+  "slug": "a0ad27128565025c",
+  "sample_number": 8,
+  "source_top_folder": "repo_11510",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11510\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11510\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 56,
+  "project_name": "AdventureWorks Report_AI Complete",
+  "page_name": "Category Tooltip",
+  "page_id": "ReportSection3776d125ce75a945057b",
+  "visual_id": "f4308d3a9a49d810ada4",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

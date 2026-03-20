@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_001",
+    "source_top_folder": "repo_11126",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11126\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 41,
+    "visual_id": "85635a800983abe08a98",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_002",
+    "source_top_folder": "repo_11126",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11126\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 53,
+    "visual_id": "04c5ce2c06d4068cb231",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_003",
+    "source_top_folder": "repo_11126",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11126\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 101,
+    "visual_id": "c92fe1eca433478e0c25",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_004",
+    "source_top_folder": "repo_11126",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11126\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 129,
+    "visual_id": "00379de84be817c279b0",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_005",
+    "source_top_folder": "repo_11126",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11126\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 197,
+    "visual_id": "ec05c33b99ccc0e8389c",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_006",
+    "source_top_folder": "repo_11157",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11157\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 5,
+    "visual_id": "3e222d64390ec021178d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_007",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 21,
+    "visual_id": "3aa3499ebfb33b036459",
+    "visual_title": "Top 10 Publisher by no.of Games Sold and Published"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_008",
+    "source_top_folder": "repo_11185",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11185\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "0c3099dc073e60361e47",
+    "visual_title": "Custo Unitário vs Eficiência Energética por Cidade"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_009",
+    "source_top_folder": "repo_11194",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11194\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "4e842e052a50b1417014",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\dbb168c5cf683d2e\\sample_010",
+    "source_top_folder": "repo_11210",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11210\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 8,
+    "visual_id": "b022f01952cda089af90",
+    "visual_title": ""
+  }
+]

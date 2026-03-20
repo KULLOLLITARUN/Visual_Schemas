@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "pageNavigator",
+  "slug": "daa9f0b5e651d8ce",
+  "sample_number": 3,
+  "source_top_folder": "repo_11196",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11196\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11196\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11196\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 24,
+  "project_name": "EDUCATION CAREER SUCCESS DASHBOARD",
+  "page_name": "Conclusion",
+  "page_id": "ReportSection59e7672b94b2e8ed8a12",
+  "visual_id": "51e82272159a6bb990d1",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

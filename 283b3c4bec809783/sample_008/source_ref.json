@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "kpi",
+  "slug": "283b3c4bec809783",
+  "sample_number": 8,
+  "source_top_folder": "repo_11560",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11560\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11560\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11560\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 34,
+  "project_name": "GDP_Productivity_PowerBI",
+  "page_name": "Unemployment",
+  "page_id": "685f744b10bdd5263435",
+  "visual_id": "05e2fea899e002c93d20",
+  "visual_title": "AvgYouthUnemployment by Year",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

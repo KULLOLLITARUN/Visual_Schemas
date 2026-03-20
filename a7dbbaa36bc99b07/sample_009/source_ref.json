@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "clusteredColumnChart",
+  "slug": "a7dbbaa36bc99b07",
+  "sample_number": 9,
+  "source_top_folder": "repo_11152",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11152\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11152\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11152\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 59,
+  "project_name": "E - Commerce Analysis",
+  "page_name": "Home",
+  "page_id": "8ab2c0a3dbdb0dbd1be9",
+  "visual_id": "a096499e19bed10ab33c",
+  "visual_title": "Total Revenue by Products",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

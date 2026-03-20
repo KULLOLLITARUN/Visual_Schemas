@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "multiRowCard",
+  "slug": "a0ad27128565025c",
+  "sample_number": 4,
+  "source_top_folder": "repo_11467",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11467\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11467\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11467\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 16,
+  "project_name": "Netflix_2019_data_analysis",
+  "page_name": "Actor ",
+  "page_id": "ReportSection07257e594ba41ed54b60",
+  "visual_id": "9c1a5a5688fb6a99b993",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

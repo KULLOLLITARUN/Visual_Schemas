@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\856040289b930425\\sample_001",
+    "source_top_folder": "repo_11234",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11234\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 5,
+    "visual_id": "95c8275909927b2aed6a",
+    "visual_title": "Age Distribution by Continent (filter Year accordingly)"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\856040289b930425\\sample_002",
+    "source_top_folder": "repo_11287",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11287\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "c5d8b9238cc0936fbc35",
+    "visual_title": "Customer Purchase Breakdown"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\856040289b930425\\sample_003",
+    "source_top_folder": "repo_11421",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11421\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 12,
+    "visual_id": "09772567c5cef586f1a9",
+    "visual_title": "Restaurant Delivery Rating"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\856040289b930425\\sample_004",
+    "source_top_folder": "repo_11421",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11421\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 17,
+    "visual_id": "60e8738ce4f832885ba9",
+    "visual_title": "Restaurant Ratings"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\856040289b930425\\sample_005",
+    "source_top_folder": "repo_11491",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11491\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 42,
+    "visual_id": "441c68dad3ab074a652f",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\856040289b930425\\sample_006",
+    "source_top_folder": "repo_11565",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11565\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 24,
+    "visual_id": "a7a7a0686c05fcdc7627",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\856040289b930425\\sample_007",
+    "source_top_folder": "repo_11565",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11565\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 63,
+    "visual_id": "dadb03bb57b553a1f31b",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\856040289b930425\\sample_008",
+    "source_top_folder": "repo_11565",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11565\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 74,
+    "visual_id": "c96a0ebf63bdffce61da",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\856040289b930425\\sample_009",
+    "source_top_folder": "repo_11618",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11618\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "79e98c90978cad8864ae",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\856040289b930425\\sample_010",
+    "source_top_folder": "repo_11658",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11658\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 32,
+    "visual_id": "10b675f6316408bbd4c7",
+    "visual_title": ""
+  }
+]

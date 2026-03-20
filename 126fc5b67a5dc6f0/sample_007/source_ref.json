@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "donutChart",
+  "slug": "126fc5b67a5dc6f0",
+  "sample_number": 7,
+  "source_top_folder": "repo_11094",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11094\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11094\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11094\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 15,
+  "project_name": "power_blinkit",
+  "page_name": "Page 1",
+  "page_id": "382c16e8fb272b1f4f6d",
+  "visual_id": "be9442435ac10e804cab",
+  "visual_title": "FAT CONTENT",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

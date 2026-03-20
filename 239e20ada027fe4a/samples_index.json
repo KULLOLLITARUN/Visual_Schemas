@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_001",
+    "source_top_folder": "repo_11077",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11077\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 4,
+    "visual_id": "783d630f570c09865d23",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_002",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 111,
+    "visual_id": "e4ba2951dc69e7f92fd1",
+    "visual_title": "Region Sales by Year"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_003",
+    "source_top_folder": "repo_11196",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11196\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 10,
+    "visual_id": "7b421663392a15d7db27",
+    "visual_title": "Career_Satisfaction Vs Work_Life_Balance"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_004",
+    "source_top_folder": "repo_11198",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11198\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "1ca20ee00b84f1540edd",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_005",
+    "source_top_folder": "repo_11198",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11198\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 5,
+    "visual_id": "4d9a6dfe0eaac692ecf5",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_006",
+    "source_top_folder": "repo_11198",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11198\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "a0676bb0a7dcfe5cffc8",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_007",
+    "source_top_folder": "repo_11210",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11210\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "e2f80dd66c5cd669f3a0",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_008",
+    "source_top_folder": "repo_11224",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11224\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 26,
+    "visual_id": "a0e9630080b663864d33",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_009",
+    "source_top_folder": "repo_11228",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11228\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "7c242a8d260c270b422e",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\239e20ada027fe4a\\sample_010",
+    "source_top_folder": "repo_11243",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11243\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "1c12fdb1fdf530ec97c7",
+    "visual_title": ""
+  }
+]

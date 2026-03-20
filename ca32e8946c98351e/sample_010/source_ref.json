@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "lineClusteredColumnComboChart",
+  "slug": "ca32e8946c98351e",
+  "sample_number": 10,
+  "source_top_folder": "repo_11298",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11298\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11298\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11298\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 9,
+  "project_name": "Marsh Revenue Analysis - FinalVersion-28",
+  "page_name": "Dashboard",
+  "page_id": "0e293be3b085bd715e7b",
+  "visual_id": "70e8fd81c875034b55e4",
+  "visual_title": "Revenue by Country",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

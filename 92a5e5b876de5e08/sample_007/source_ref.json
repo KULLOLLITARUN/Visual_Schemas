@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "treemap",
+  "slug": "92a5e5b876de5e08",
+  "sample_number": 7,
+  "source_top_folder": "repo_11133",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11133\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11133\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11133\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 2,
+  "project_name": "Deparrment Spend Analysis",
+  "page_name": "Department Spend Overview",
+  "page_id": "ReportSection",
+  "visual_id": "31d463a0a0126c392080",
+  "visual_title": "Departmental Cost Breakdown",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

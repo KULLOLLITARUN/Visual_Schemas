@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\283b3c4bec809783\\sample_001",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 90,
+    "visual_id": "1b34af3127f4e74d1ba9",
+    "visual_title": "Avg Sales by Era"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\283b3c4bec809783\\sample_002",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 99,
+    "visual_id": "7fbb55dbcdec1a5ed9d5",
+    "visual_title": "Avg Sales by Year"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\283b3c4bec809783\\sample_003",
+    "source_top_folder": "repo_11338",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11338\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 20,
+    "visual_id": "8e80291000b02a49b56d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\283b3c4bec809783\\sample_004",
+    "source_top_folder": "repo_11344",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11344\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 3,
+    "visual_id": "02207616e18da0b292e9",
+    "visual_title": "sales 2004 based on months"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\283b3c4bec809783\\sample_005",
+    "source_top_folder": "repo_11510",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "0bfdf045a5062072de83",
+    "visual_title": "Monthly Orders"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\283b3c4bec809783\\sample_006",
+    "source_top_folder": "repo_11510",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 18,
+    "visual_id": "8b4d191b63e91927eb14",
+    "visual_title": "Monthly Returns"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\283b3c4bec809783\\sample_007",
+    "source_top_folder": "repo_11510",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 28,
+    "visual_id": "d44689a4b6b0bc04054b",
+    "visual_title": "Monthly Revenue"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\283b3c4bec809783\\sample_008",
+    "source_top_folder": "repo_11560",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11560\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 34,
+    "visual_id": "05e2fea899e002c93d20",
+    "visual_title": "AvgYouthUnemployment by Year"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\283b3c4bec809783\\sample_009",
+    "source_top_folder": "repo_11694",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11694\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "0b0c9c100d07672cee6c",
+    "visual_title": "Yearly Avg. Patient Payment Trend"
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\283b3c4bec809783\\sample_010",
+    "source_top_folder": "repo_11694",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11694\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "16cfb4d3d0aea3f0829d",
+    "visual_title": " Monthly Procedure Volume"
+  }
+]

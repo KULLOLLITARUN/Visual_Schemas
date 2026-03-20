@@ -1,0 +1,72 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\34768feae470e129\\sample_001",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 4,
+    "visual_id": "4ecfb782e75f7fddcfaa",
+    "visual_title": "Bitcoin Volume vs Bitcoin Price by Cluster"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\34768feae470e129\\sample_002",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 5,
+    "visual_id": "66971f085ed188254221",
+    "visual_title": "Boxplot of USD Price by Cluster"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\34768feae470e129\\sample_003",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 6,
+    "visual_id": "7865df31467597109971",
+    "visual_title": "USD Volume vs USD Price by Cluster"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\34768feae470e129\\sample_004",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 8,
+    "visual_id": "9e82334ea2900f15f8cc",
+    "visual_title": "Boxplot of Bitcoin Price by Cluster"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\34768feae470e129\\sample_005",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 20,
+    "visual_id": "e1ca4d75a19aab5b4d1e",
+    "visual_title": "Bitcoin Price Trend Across Market Clusters"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\34768feae470e129\\sample_006",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 21,
+    "visual_id": "ec319839554de593b4e9",
+    "visual_title": "USD Price Trend Across Market Clusters"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\34768feae470e129\\sample_007",
+    "source_top_folder": "repo_12790",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 46,
+    "visual_id": "effc7f6df3e3d9dd1551",
+    "visual_title": "PCA Clustering Result"
+  }
+]

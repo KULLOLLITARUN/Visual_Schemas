@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "map",
+  "slug": "16c71f3efff79291",
+  "sample_number": 8,
+  "source_top_folder": "repo_11217",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11217\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11217\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11217\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 11,
+  "project_name": "FC 25 League Dashboard",
+  "page_name": "League Drill Through",
+  "page_id": "5aa5a5bddfde49d02ab9",
+  "visual_id": "77d8f57ee663973a883e",
+  "visual_title": "Total Players by Nation",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

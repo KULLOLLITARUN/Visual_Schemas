@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "filledMap",
+  "slug": "34101ba957a4b034",
+  "sample_number": 7,
+  "source_top_folder": "repo_11219",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11219\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11219\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11219\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 2,
+  "project_name": "Accidents_Data_Visualization_in_TG,AP,KA",
+  "page_name": "Page 1",
+  "page_id": "5b566747cb3d70b36d59",
+  "visual_id": "4ce5a1a07aa332b0cf12",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

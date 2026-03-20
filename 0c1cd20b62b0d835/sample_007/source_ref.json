@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "slicer",
+  "slug": "0c1cd20b62b0d835",
+  "sample_number": 7,
+  "source_top_folder": "PlotlyJS Visual by Akvelon",
+  "source_folder_name": "training",
+  "rel_source_folder": "PlotlyJS Visual by Akvelon\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\PlotlyJS Visual by Akvelon\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "PlotlyJS Visual by Akvelon\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 45,
+  "project_name": "PlotlyJS Visual by Akvelon",
+  "page_name": "Bar chart (Highlights off)",
+  "page_id": "ReportSection9675860022db8010a70b",
+  "visual_id": "9cd484448a22d8305e05",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

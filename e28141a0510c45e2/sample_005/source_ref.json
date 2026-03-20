@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "actionButton",
+  "slug": "e28141a0510c45e2",
+  "sample_number": 5,
+  "source_top_folder": "Percentage Gauge",
+  "source_folder_name": "training",
+  "rel_source_folder": "Percentage Gauge\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Percentage Gauge\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 13,
+  "project_name": "Percentage Gauge",
+  "page_name": "05. Details",
+  "page_id": "3450934f7ea407709479",
+  "visual_id": "aa9ba87951490aee8a27",
+  "visual_title": "BTO - Back",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

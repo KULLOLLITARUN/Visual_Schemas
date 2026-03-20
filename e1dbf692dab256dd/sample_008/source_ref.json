@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "ribbonChart",
+  "slug": "e1dbf692dab256dd",
+  "sample_number": 8,
+  "source_top_folder": "repo_11550",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11550\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11550\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11550\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 6,
+  "project_name": "Sales DashBoard",
+  "page_name": "Page 1",
+  "page_id": "ReportSection",
+  "visual_id": "6c0b7de03bc4c9a1df7e",
+  "visual_title": "Sales by Month",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

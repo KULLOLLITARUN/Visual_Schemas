@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "clusteredBarChart",
+  "slug": "8de38fc9f9e178e1",
+  "sample_number": 2,
+  "source_top_folder": "repo_11078",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11078\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11078\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11078\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 7,
+  "project_name": "Project",
+  "page_name": "Page 1",
+  "page_id": "0114febe796edbc1adfc",
+  "visual_id": "87b18ee8ec8529c9b61a",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

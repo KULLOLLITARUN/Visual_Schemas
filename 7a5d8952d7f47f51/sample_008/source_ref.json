@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "pieChart",
+  "slug": "7a5d8952d7f47f51",
+  "sample_number": 8,
+  "source_top_folder": "repo_11123",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11123\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11123\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11123\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 6,
+  "project_name": "Sales Report",
+  "page_name": "Page 1",
+  "page_id": "ReportSection",
+  "visual_id": "67e51d6d8d1128db78e8",
+  "visual_title": "Revenue by SubCategory Name",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

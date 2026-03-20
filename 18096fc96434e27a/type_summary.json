@@ -1,0 +1,16 @@
+{
+  "category": "core",
+  "visual_type": "qnaVisual",
+  "slug": "18096fc96434e27a",
+  "total_found": 6,
+  "samples_saved": 6,
+  "unique_training_files": 6,
+  "training_files": [
+    "repo_11157\\training\\visuals_training.jsonl",
+    "repo_11376\\training\\visuals_training.jsonl",
+    "repo_11510\\training\\visuals_training.jsonl",
+    "repo_11589\\training\\visuals_training.jsonl",
+    "repo_11704\\training\\visuals_training.jsonl",
+    "repo_11897\\training\\visuals_training.jsonl"
+  ]
+}

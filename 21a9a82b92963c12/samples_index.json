@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_001",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "26b48ed903bb51d09164",
+    "visual_title": "TXT-Description"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_002",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 3,
+    "visual_id": "528d7b28cc633ce44044",
+    "visual_title": "TXT-Title"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_003",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 8,
+    "visual_id": "47ab4d45a2adcb133300",
+    "visual_title": "TXT - General Description"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_004",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 12,
+    "visual_id": "a3c657212a7b547ec562",
+    "visual_title": "TXT - Back Description"
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_005",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 15,
+    "visual_id": "cc0d3a2dc096bd8485a3",
+    "visual_title": "TXT - Drillthrough Description"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_006",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 16,
+    "visual_id": "fb39f0679a456a619b17",
+    "visual_title": "TXT - Title"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_007",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 21,
+    "visual_id": "3404d420c515e007bb9b",
+    "visual_title": "TXT-Scale Description"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_008",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 23,
+    "visual_id": "4077284b2c728050d5dd",
+    "visual_title": "TXT-Main Title"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_009",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 25,
+    "visual_id": "54ca9e8f5c8cac164a02",
+    "visual_title": "TXT - Default Title"
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\21a9a82b92963c12\\sample_010",
+    "source_top_folder": "Percentage Gauge",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Percentage Gauge\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 28,
+    "visual_id": "8a36b22d97a2abbe65d1",
+    "visual_title": "TXT-Scale Title"
+  }
+]

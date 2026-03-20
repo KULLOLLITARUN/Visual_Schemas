@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "columnChart",
+  "slug": "89221e061aea780c",
+  "sample_number": 3,
+  "source_top_folder": "Play Axis (Dynamic Slicer)",
+  "source_folder_name": "training",
+  "rel_source_folder": "Play Axis (Dynamic Slicer)\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Play Axis (Dynamic Slicer)\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Play Axis (Dynamic Slicer)\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 14,
+  "project_name": "Play Axis (Dynamic Slicer)",
+  "page_name": "Caption Disabled/Loop Enabled",
+  "page_id": "ReportSection2",
+  "visual_id": "VisualContainer5",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

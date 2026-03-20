@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "scriptVisual",
+  "slug": "34768feae470e129",
+  "sample_number": 7,
+  "source_top_folder": "repo_12790",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_12790\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_12790\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_12790\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 46,
+  "project_name": "Crypto-Market-States-Analysis",
+  "page_name": "04 Methodology",
+  "page_id": "680958e22962b2ae16b9",
+  "visual_id": "effc7f6df3e3d9dd1551",
+  "visual_title": "PCA Clustering Result",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

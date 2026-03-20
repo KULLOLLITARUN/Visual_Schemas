@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedBarChart",
+  "slug": "81a08084375e5dc2",
+  "sample_number": 10,
+  "source_top_folder": "repo_11620",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11620\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11620\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11620\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 39,
+  "project_name": "Beauty and Skincare E-store",
+  "page_name": "Discount Strategy",
+  "page_id": "8f04fb6a81523516fda9",
+  "visual_id": "fe5b42cd022d80e8a2c0",
+  "visual_title": "Profit % Split",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

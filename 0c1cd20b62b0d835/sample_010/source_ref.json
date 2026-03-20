@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "slicer",
+  "slug": "0c1cd20b62b0d835",
+  "sample_number": 10,
+  "source_top_folder": "Power KPI Matrix",
+  "source_folder_name": "training",
+  "rel_source_folder": "Power KPI Matrix\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Power KPI Matrix\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Power KPI Matrix\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 23,
+  "project_name": "Power KPI Matrix",
+  "page_name": "Row-Based Data Model Sample",
+  "page_id": "ReportSection32aa421072131095c9a7",
+  "visual_id": "ca4f99c1648604258896",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

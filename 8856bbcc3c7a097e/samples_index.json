@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_001",
+    "source_top_folder": "Play Axis (Dynamic Slicer)",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Play Axis (Dynamic Slicer)\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 12,
+    "visual_id": "VisualContainer3",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_002",
+    "source_top_folder": "Process Mining with Power BI",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Process Mining with Power BI\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 38,
+    "visual_id": "65f7d18640200cd1a590",
+    "visual_title": "Termporal Distribution of Cases and Variants"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_003",
+    "source_top_folder": "repo_11071",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11071\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 2,
+    "visual_id": "15ef533e6d7477e709ad",
+    "visual_title": "Revenvue by Trend"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_004",
+    "source_top_folder": "repo_11080",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11080\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 15,
+    "visual_id": "7d4a4438f8f22da2d0e5",
+    "visual_title": " OUTLET ESTABLISHMENT "
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_005",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 3,
+    "visual_id": "67011e9764cde17d2be1",
+    "visual_title": "Průměrný věk matky při narození dítěte"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_006",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "c9e5dabdd9dd366e3972",
+    "visual_title": "Počet narozených v ČR"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_007",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 10,
+    "visual_id": "d070cc9e7f5797f6ff4b",
+    "visual_title": "Průměrný věk matky při narození prvního dítěte"
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_008",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 28,
+    "visual_id": "941863767e6ce41053a9",
+    "visual_title": "Hrubá míra porodnosti v EU (průměr počtu narozených na 1000 obyvatel)"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_009",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 33,
+    "visual_id": "2fa61ccbb104d65bcc7e",
+    "visual_title": "Hrubá míra porodnosti v ČR (počet narozených na 1000 obyvatel)"
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\8856bbcc3c7a097e\\sample_010",
+    "source_top_folder": "repo_11087",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11087\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 9,
+    "visual_id": "d20793babd236d513876",
+    "visual_title": "Monthly Return Trend"
+  }
+]

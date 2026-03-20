@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedBarChart",
+  "slug": "81a08084375e5dc2",
+  "sample_number": 5,
+  "source_top_folder": "repo_11246",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11246\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11246\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11246\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 14,
+  "project_name": "HR_Analytics Dashboard",
+  "page_name": "Page 1",
+  "page_id": "e886268b80b5612f3d7c",
+  "visual_id": "74a1b87521cb22d2e656",
+  "visual_title": "KPI Achievement & Awards",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

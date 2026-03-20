@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedBarChart",
+  "slug": "81a08084375e5dc2",
+  "sample_number": 6,
+  "source_top_folder": "repo_11260",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11260\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11260\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11260\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 7,
+  "project_name": "HR Employee Attrition",
+  "page_name": "General Overview",
+  "page_id": "1294e66b42c96a7aad7e",
+  "visual_id": "863e73ebf9f5dee78ed1",
+  "visual_title": "Attrition Rate by Job Role",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

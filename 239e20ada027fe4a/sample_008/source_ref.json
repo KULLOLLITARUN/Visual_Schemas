@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "lineStackedColumnComboChart",
+  "slug": "239e20ada027fe4a",
+  "sample_number": 8,
+  "source_top_folder": "repo_11224",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11224\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11224\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11224\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 26,
+  "project_name": "PrcticeDash_1",
+  "page_name": "Page 3",
+  "page_id": "80ffc405b455c00210ca",
+  "visual_id": "a0e9630080b663864d33",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

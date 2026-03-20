@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_001",
+    "source_top_folder": "Process Mining with Power BI",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Process Mining with Power BI\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "a6961430e078997c5be9",
+    "visual_title": "Vendor Distribution"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_002",
+    "source_top_folder": "Process Mining with Power BI",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Process Mining with Power BI\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 43,
+    "visual_id": "8d78be88b40d0e87e104",
+    "visual_title": "Vendor Distribution"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_003",
+    "source_top_folder": "repo_11085",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11085\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "ddcc32c30405ca1618ec",
+    "visual_title": "Poměr dívek a chlapců"
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_004",
+    "source_top_folder": "repo_11087",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11087\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 8,
+    "visual_id": "c38bfa1b6e69d14c273b",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_005",
+    "source_top_folder": "repo_11098",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11098\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 6,
+    "visual_id": "c3f539563021f6535d3a",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_006",
+    "source_top_folder": "repo_11104",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11104\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 4,
+    "visual_id": "920b519228203905ae8b",
+    "visual_title": "Gender"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_007",
+    "source_top_folder": "repo_11104",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11104\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "4995662c19cb86776c58",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_008",
+    "source_top_folder": "repo_11123",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11123\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 6,
+    "visual_id": "67e51d6d8d1128db78e8",
+    "visual_title": "Revenue by SubCategory Name"
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_009",
+    "source_top_folder": "repo_11143",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11143\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 14,
+    "visual_id": "d76d3eb940adb2104042",
+    "visual_title": "Passengers Satisfaction"
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\7a5d8952d7f47f51\\sample_010",
+    "source_top_folder": "repo_11159",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11159\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 15,
+    "visual_id": "09cb4901460277625a50",
+    "visual_title": "Top Genre by global sales"
+  }
+]

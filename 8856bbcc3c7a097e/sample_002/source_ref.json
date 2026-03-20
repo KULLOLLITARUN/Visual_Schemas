@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "lineChart",
+  "slug": "8856bbcc3c7a097e",
+  "sample_number": 2,
+  "source_top_folder": "Process Mining with Power BI",
+  "source_folder_name": "training",
+  "rel_source_folder": "Process Mining with Power BI\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Process Mining with Power BI\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Process Mining with Power BI\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 38,
+  "project_name": "Process Mining with Power BI",
+  "page_name": "Temporal Distribution",
+  "page_id": "ReportSection84aaecc42380cd190645",
+  "visual_id": "65f7d18640200cd1a590",
+  "visual_title": "Termporal Distribution of Cases and Variants",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

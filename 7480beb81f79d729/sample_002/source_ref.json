@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "card",
+  "slug": "7480beb81f79d729",
+  "sample_number": 2,
+  "source_top_folder": "Process Mining with Power BI",
+  "source_folder_name": "training",
+  "rel_source_folder": "Process Mining with Power BI\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Process Mining with Power BI\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Process Mining with Power BI\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 1,
+  "project_name": "Process Mining with Power BI",
+  "page_name": "Ressources",
+  "page_id": "ReportSection5dc68fb1678979e48072",
+  "visual_id": "1c6f8ed683a1c17b3001",
+  "visual_title": "Average Process Time [Days]",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

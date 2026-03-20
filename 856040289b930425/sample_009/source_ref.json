@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedColumnChart",
+  "slug": "856040289b930425",
+  "sample_number": 9,
+  "source_top_folder": "repo_11618",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11618\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11618\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11618\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 11,
+  "project_name": "Loan Powerbi",
+  "page_name": "Risk Analysis",
+  "page_id": "1493c26524d815bd15f1",
+  "visual_id": "79e98c90978cad8864ae",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

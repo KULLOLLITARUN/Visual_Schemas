@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedColumnChart",
+  "slug": "856040289b930425",
+  "sample_number": 3,
+  "source_top_folder": "repo_11421",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11421\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11421\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11421\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 12,
+  "project_name": "BI Final Project - Restaurants Copy",
+  "page_name": "Summary",
+  "page_id": "e6a673de3cb22c51a38b",
+  "visual_id": "09772567c5cef586f1a9",
+  "visual_title": "Restaurant Delivery Rating",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

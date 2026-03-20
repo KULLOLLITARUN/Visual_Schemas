@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "lineStackedColumnComboChart",
+  "slug": "239e20ada027fe4a",
+  "sample_number": 9,
+  "source_top_folder": "repo_11228",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11228\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11228\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11228\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 2,
+  "project_name": "Monthly Expenses",
+  "page_name": "Page 1",
+  "page_id": "1f2082257aeb959c8c7d",
+  "visual_id": "7c242a8d260c270b422e",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

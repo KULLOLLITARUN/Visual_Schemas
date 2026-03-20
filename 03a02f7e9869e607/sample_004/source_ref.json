@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "waterfallChart",
+  "slug": "03a02f7e9869e607",
+  "sample_number": 4,
+  "source_top_folder": "repo_11210",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11210\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11210\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11210\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 7,
+  "project_name": "Dashboard_PerformanceReport",
+  "page_name": "Page 1",
+  "page_id": "c31f5510c7e1b485cd04",
+  "visual_id": "acf2762474f97c6d2be8",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

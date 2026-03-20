@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "stackedAreaChart",
+  "slug": "ac3053ca390ecf48",
+  "sample_number": 10,
+  "source_top_folder": "repo_11618",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11618\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11618\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11618\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 105,
+  "project_name": "Loan Powerbi",
+  "page_name": "Overview",
+  "page_id": "d5cfa764661e11e7c7e9",
+  "visual_id": "04c85c28e8df913efeb7",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

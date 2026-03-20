@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "bookmarkNavigator",
+  "slug": "a03a876bd9b5c8cd",
+  "sample_number": 10,
+  "source_top_folder": "repo_13074",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_13074\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_13074\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_13074\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 4,
+  "project_name": "CoffeeShopSales",
+  "page_name": "Page 1",
+  "page_id": "baad0d3276fcda977872",
+  "visual_id": "5a447f387da99979a560",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

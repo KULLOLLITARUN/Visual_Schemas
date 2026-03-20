@@ -1,0 +1,102 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_001",
+    "source_top_folder": "Power Slicer",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "Power Slicer\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 4,
+    "visual_id": "64765d35448041988078",
+    "visual_title": "Sales by ECS"
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_002",
+    "source_top_folder": "repo_11123",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11123\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "1865b0fba5463a4d9ed2",
+    "visual_title": "Revenue by Year and ProductName"
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_003",
+    "source_top_folder": "repo_11137",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11137\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "a0e34cd93af5f1426801",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_004",
+    "source_top_folder": "repo_11210",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11210\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 7,
+    "visual_id": "acf2762474f97c6d2be8",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_005",
+    "source_top_folder": "repo_11298",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11298\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 44,
+    "visual_id": "b0a6396f40c0c6c50836",
+    "visual_title": "Premium Over Months"
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_006",
+    "source_top_folder": "repo_11298",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11298\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 50,
+    "visual_id": "da67dbb40268da907cb0",
+    "visual_title": "Premium Over Months"
+  },
+  {
+    "sample_number": 7,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_007",
+    "source_top_folder": "repo_11338",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11338\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 3,
+    "visual_id": "9b483d11d493dc9d53b3",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 8,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_008",
+    "source_top_folder": "repo_11491",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11491\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "59c7ed8c40dac2162407",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 9,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_009",
+    "source_top_folder": "repo_11571",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11571\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "7ba68781868c0783192b",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 10,
+    "sample_folder": "core\\03a02f7e9869e607\\sample_010",
+    "source_top_folder": "repo_11618",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11618\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 87,
+    "visual_id": "57add7cdfe033e9bddb4",
+    "visual_title": ""
+  }
+]

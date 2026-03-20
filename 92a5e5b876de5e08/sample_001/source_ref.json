@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "treemap",
+  "slug": "92a5e5b876de5e08",
+  "sample_number": 1,
+  "source_top_folder": "Power Slicer",
+  "source_folder_name": "training",
+  "rel_source_folder": "Power Slicer\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\Power Slicer\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "Power Slicer\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 5,
+  "project_name": "Power Slicer",
+  "page_name": "第 1 页",
+  "page_id": "ReportSection",
+  "visual_id": "cc4909996c81231aa204",
+  "visual_title": "Analysis Sales",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

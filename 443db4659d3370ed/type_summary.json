@@ -1,0 +1,11 @@
+{
+  "category": "core",
+  "visual_type": "pythonVisual",
+  "slug": "443db4659d3370ed",
+  "total_found": 3,
+  "samples_saved": 3,
+  "unique_training_files": 1,
+  "training_files": [
+    "repo_11391\\training\\visuals_training.jsonl"
+  ]
+}

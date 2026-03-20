@@ -1,0 +1,62 @@
+[
+  {
+    "sample_number": 1,
+    "sample_folder": "core\\18096fc96434e27a\\sample_001",
+    "source_top_folder": "repo_11157",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11157\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 1,
+    "visual_id": "610da3b45744355ab19d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 2,
+    "sample_folder": "core\\18096fc96434e27a\\sample_002",
+    "source_top_folder": "repo_11376",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11376\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 47,
+    "visual_id": "c0368a776e997070a7c4",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 3,
+    "sample_folder": "core\\18096fc96434e27a\\sample_003",
+    "source_top_folder": "repo_11510",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11510\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 46,
+    "visual_id": "605f5d8d94277707bb8d",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 4,
+    "sample_folder": "core\\18096fc96434e27a\\sample_004",
+    "source_top_folder": "repo_11589",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11589\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 11,
+    "visual_id": "4c9c29148231c578b409",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 5,
+    "sample_folder": "core\\18096fc96434e27a\\sample_005",
+    "source_top_folder": "repo_11704",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11704\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 5,
+    "visual_id": "3d62a6f388991cd8ebc4",
+    "visual_title": ""
+  },
+  {
+    "sample_number": 6,
+    "sample_folder": "core\\18096fc96434e27a\\sample_006",
+    "source_top_folder": "repo_11897",
+    "source_folder_name": "training",
+    "rel_training_jsonl": "repo_11897\\training\\visuals_training.jsonl",
+    "visual_row_index_1based": 80,
+    "visual_id": "c6f74a8c904f9c33c728",
+    "visual_title": "Question & Answer section"
+  }
+]

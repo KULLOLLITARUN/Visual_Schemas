@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "hundredPercentStackedAreaChart",
+  "slug": "2d276fcb5d632e9e",
+  "sample_number": 2,
+  "source_top_folder": "repo_12661",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_12661\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_12661\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_12661\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 15,
+  "project_name": "restaurant-ratings-analytics",
+  "page_name": "DINING",
+  "page_id": "53b455ce47b2df14529d",
+  "visual_id": "08fa9f0cc649f40d4ef6",
+  "visual_title": "RESTAURANT PRICE LEVELS vs. PARKING",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

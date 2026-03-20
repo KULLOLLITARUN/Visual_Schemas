@@ -1,0 +1,27 @@
+{
+  "category": "core",
+  "visual_type": "azureMap",
+  "slug": "221188ace6054ecd",
+  "total_found": 24,
+  "samples_saved": 10,
+  "unique_training_files": 17,
+  "training_files": [
+    "repo_11185\\training\\visuals_training.jsonl",
+    "repo_11310\\training\\visuals_training.jsonl",
+    "repo_11620\\training\\visuals_training.jsonl",
+    "repo_11678\\training\\visuals_training.jsonl",
+    "repo_11842\\training\\visuals_training.jsonl",
+    "repo_12177\\training\\visuals_training.jsonl",
+    "repo_12237\\training\\visuals_training.jsonl",
+    "repo_12344\\training\\visuals_training.jsonl",
+    "repo_12775\\training\\visuals_training.jsonl",
+    "repo_12827\\training\\visuals_training.jsonl",
+    "repo_12828\\training\\visuals_training.jsonl",
+    "repo_12879\\training\\visuals_training.jsonl",
+    "repo_12883\\training\\visuals_training.jsonl",
+    "repo_12942\\training\\visuals_training.jsonl",
+    "repo_12984\\training\\visuals_training.jsonl",
+    "repo_13071\\training\\visuals_training.jsonl",
+    "repo_13102\\training\\visuals_training.jsonl"
+  ]
+}

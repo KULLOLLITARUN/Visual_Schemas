@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "bookmarkNavigator",
+  "slug": "a03a876bd9b5c8cd",
+  "sample_number": 3,
+  "source_top_folder": "repo_11747",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11747\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11747\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11747\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 7,
+  "project_name": "Space Mission 1957-2022 PowerBI Project",
+  "page_name": "INSIGHTS (ISRO Analysis)",
+  "page_id": "a55ce7f300958ce5ba24",
+  "visual_id": "7dd6eb75085b15d4b97c",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}

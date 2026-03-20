@@ -1,0 +1,19 @@
+{
+  "category": "core",
+  "visual_type": "lineStackedColumnComboChart",
+  "slug": "239e20ada027fe4a",
+  "sample_number": 10,
+  "source_top_folder": "repo_11243",
+  "source_folder_name": "training",
+  "rel_source_folder": "repo_11243\\training",
+  "source_training_jsonl": "D:\\Quintesys Technologies\\Power_Native\\Powerbi_projects\\Powerbi_projects\\pbip_feature\\repo_11243\\training\\visuals_training.jsonl",
+  "rel_training_jsonl": "repo_11243\\training\\visuals_training.jsonl",
+  "visual_row_index_1based": 1,
+  "project_name": "global sales",
+  "page_name": "Page 1",
+  "page_id": "d6e70972e30a10b4254b",
+  "visual_id": "1c12fdb1fdf530ec97c7",
+  "visual_title": "",
+  "is_custom_visual": 0,
+  "custom_visual_id": ""
+}
